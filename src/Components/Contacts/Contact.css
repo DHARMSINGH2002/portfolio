@@ -1,0 +1,168 @@
+#contact {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 40px;
+    background: radial-gradient(circle at top left, rgba(81, 198, 243, 0.14), transparent 30%),
+      radial-gradient(circle at bottom right, rgba(200, 112, 235, 0.18), transparent 35%),
+      rgba(16, 20, 28, 1);
+    animation: fadeInBackground 1.2s ease both;
+}
+
+.leftcontact,
+.rightcontact {
+    flex: 1;
+    max-width: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.leftcontact {
+    animation: slideInLeft 1s ease both;
+}
+
+.leftcontact img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 28px;
+    box-shadow: 0 28px 80px rgba(15, 35, 72, 0.32);
+    animation: floatImage 6s ease-in-out infinite;
+    transform-origin: center;
+}
+
+.rightcontact {
+    animation: slideInRight 1s ease 0.2s both;
+}
+
+.rightcontact form {
+    width: 100%;
+    max-width: 520px;
+    display: grid;
+    gap: 18px;
+    padding: 32px 26px;
+    border-radius: 28px;
+    background: rgba(17, 25, 40, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(12px);
+}
+
+.rightcontact input[type="text"],
+.rightcontact input[type="email"],
+.rightcontact textarea {
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(14, 20, 34, 0.86);
+    color: #f4faff;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+    outline: none;
+}
+
+.rightcontact input[type="text"]::placeholder,
+.rightcontact input[type="email"]::placeholder,
+.rightcontact textarea::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.rightcontact input[type="text"]:focus,
+.rightcontact input[type="email"]:focus,
+.rightcontact textarea:focus {
+    border-color: rgba(94, 186, 255, 0.75);
+    box-shadow: 0 0 0 6px rgba(94, 186, 255, 0.12);
+    transform: translateY(-1px);
+}
+
+.rightcontact textarea {
+    min-height: 190px;
+    resize: vertical;
+}
+
+#btn {
+    width: 100%;
+    padding: 16px 18px;
+    border: none;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #6dd5fa 0%, #2980b9 100%);
+    color: #0d1b2a;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+    box-shadow: 0 18px 28px rgba(81, 171, 255, 0.24);
+}
+
+#btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 24px 40px rgba(81, 171, 255, 0.32);
+}
+
+#btn:active {
+    transform: translateY(0);
+    opacity: 0.95;
+}
+
+@media (max-width: 920px) {
+    #contact {
+        flex-direction: column;
+        padding: 40px 24px;
+    }
+
+    .leftcontact,
+    .rightcontact {
+        width: 100%;
+        max-width: none;
+    }
+
+    .leftcontact {
+        order: 2;
+    }
+
+    .rightcontact {
+        order: 1;
+    }
+}
+
+@media (max-width: 560px) {
+    #contact {
+        padding: 28px 16px;
+        gap: 24px;
+    }
+
+    .rightcontact form {
+        padding: 24px 20px;
+    }
+
+    .rightcontact input[type="text"],
+    .rightcontact input[type="email"],
+    .rightcontact textarea,
+    #btn {
+        border-radius: 16px;
+    }
+}
+
+@keyframes floatImage {
+    0%, 100% { transform: translateY(0px) rotate(-0.4deg); }
+    50% { transform: translateY(-16px) rotate(0.4deg); }
+}
+
+@keyframes slideInLeft {
+    from { opacity: 0; transform: translateX(-42px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+    from { opacity: 0; transform: translateX(42px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInBackground {
+    from { opacity: 0.55; }
+    to { opacity: 1; }
+}

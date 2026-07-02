@@ -1,0 +1,152 @@
+#about {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 40px;
+    padding: 60px 40px;
+    min-height: 78vh;
+    color: #eef6ff;
+}
+
+.leftabout,
+.rightabout {
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+
+.leftabout {
+    gap: 40px;
+    justify-content: center;
+}
+
+.circle-line {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.circle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #52c7f6 0%, #3a8fe1 100%);
+    box-shadow: 0 0 20px rgba(82, 199, 246, 0.4);
+}
+
+.line {
+    width: 4px;
+    flex: 1;
+    min-height: 100px;
+    background: linear-gradient(180deg, rgba(82, 199, 246, 0.9), rgba(255, 255, 255, 0.14));
+    border-radius: 4px;
+}
+
+.aboutdetails {
+    width: 100%;
+    max-width: 700px;
+    display: grid;
+    gap: 28px;
+}
+
+.personalinfo {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(173, 216, 230, 0.16);
+    border-radius: 22px;
+    padding: 28px 28px 24px;
+    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.18);
+}
+
+.personalinfo h1 {
+    font-size: 1.9rem;
+    margin-bottom: 18px;
+    letter-spacing: 0.02em;
+    background: linear-gradient(90deg, rgb(66, 180, 205), rgb(240, 248, 255));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.personalinfo .info {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+}
+
+.personalinfo .info li {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: rgba(235, 244, 255, 0.92);
+}
+
+.personalinfo .info li strong {
+    display: inline-block;
+    min-width: 110px;
+    font-weight: 700;
+    color: #84d1ff;
+}
+
+.rightabout {
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+
+@media (max-width: 980px) {
+    #about {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 24px;
+        min-height: auto;
+    }
+
+    .leftabout,
+    .rightabout {
+        width: 100%;
+    }
+
+    .leftabout {
+        gap: 30px;
+        padding-bottom: 10px;
+    }
+}
+
+@media (max-width: 700px) {
+    .aboutdetails {
+        gap: 22px;
+    }
+
+    .personalinfo {
+        padding: 22px 20px 20px;
+    }
+
+    .personalinfo h1 {
+        font-size: 1.6rem;
+    }
+
+    .aboutdetails .info li {
+        font-size: 0.96rem;
+    }
+}
+
+@media (max-width: 520px) {
+    #about {
+        padding: 28px 18px;
+        gap: 20px;
+    }
+
+    .circle-line {
+        gap: 14px;
+    }
+
+    .circle {
+        width: 14px;
+        height: 14px;
+    }
+
+    .line {
+        min-height: 80px;
+    }
+}

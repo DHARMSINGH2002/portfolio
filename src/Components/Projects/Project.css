@@ -1,0 +1,29 @@
+#projects{
+    width: 100%;
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.slider{
+   width:100%;
+   height :300px;
+  
+   display: flex;
+   align-items: center;
+   overflow-x:scroll;
+   overflow-y:hidden;
+   gap:30px;
+   scrollbar-width: none;
+}
+
+#projects h1{
+    font-size:4vmax;
+    background: linear-gradient(to right,rgb(215, 116, 152),white);
+    background-clip: text;
+    color: transparent;
+    text-align : center; 
+}
